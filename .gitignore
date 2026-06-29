@@ -1,0 +1,21 @@
+# Sanal ortamı asla yükleme
+venv/
+__pycache__/
+*.pyc
+
+# API anahtarlarının olduğu dosyayı asla yükleme
+.env
+
+# OS dosyaları
+.DS_Store
+
+# Mobil uygulama build çıktıları
+node_modules/
+ios/Pods/
+ios/Podfile.lock
+# Hassas dosyalar (Bunların yoksayıldığından emin olun)
+backend/token.json
+backend/credentials.json
+.envbackend/token.json
+backend/credentials.json
+.env
